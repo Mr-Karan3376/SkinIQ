@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+artifacts/skin_ai.db
+.vscode/
+.DS_Store
+*.zip
